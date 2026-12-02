@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en" data-preview="yes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbf7ee"><meta name="description" content="Design a cake in 3D and reserve it for pickup at Butterform Cake Studio."><title>Butterform · Cake Studio</title><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23842144%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23ffeae2%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2049h40M16%2046V30q4-6%208%200%204-7%208%200%204-7%208%200%204-6%208%200v16zM20%2026q12-7%2024%200M32%2024v-6%22%2F%3E%3Cpath%20d%3D%22M31%2018q-7-3%200-10%207%206%202%2010z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"><style>:root{--paper:#fbf7ef;--ink:#371f27;--wine:#852643;--wine2:#6b1d36;--muted:#705960;--line:#d9c7bf;--sand:#f3e9d9;--card:#fffaf2;--pink:#f3c9d4;--serif:Georgia,"Times New Roman",serif;--sans:"Segoe UI",Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:1rem}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--sans)}h1,h2,h3,p,figure{margin:0}button,input,select{font:inherit;color:inherit}button,a{touch-action:manipulation}a{color:inherit;text-decoration:none}button{cursor:pointer}button:disabled{cursor:wait;opacity:.55}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,canvas:focus-visible{outline:3px solid #9a3557;outline-offset:4px}button,a,input,select{transition:background .2s,color .2s,transform .2s,border-color .2s}a.button:hover,button.button:hover{background:var(--wine2);transform:translateY(-2px)}a.textlink:hover,nav a:hover,.foot>a:hover{color:var(--wine)}[hidden]{display:none!important}.skip{position:absolute;left:.5rem;top:-5rem;background:#fff;padding:.75rem;z-index:9}.skip:focus{top:.5rem}
+.wrap,.mast{width:min(1180px,calc(100% - 96px));margin:auto}.mast{display:flex;align-items:center;justify-content:space-between;gap:2rem;min-height:85px;border-bottom:1px solid var(--line)}.wordmark{font:600 2.05rem/.9 var(--serif);letter-spacing:-.08em;display:inline-flex;align-items:center}.floret{font:normal 1.85rem/1 var(--serif);color:var(--wine);margin-right:.35rem}.brand-dot{color:var(--wine)}nav,.actions{display:flex;align-items:center;gap:1.7rem}nav a,.nav-action,.textlink{font-size:.91rem;font-weight:650}.outline,.button,.queuebar button{border:1px solid var(--wine);border-radius:100px;padding:.68rem 1.25rem;display:inline-flex;align-items:center;justify-content:center}.outline{color:var(--wine)}.outline:hover{background:#f2dce1}.button{background:var(--wine);color:#fff9f4;font-weight:650}.actions .button{padding:.93rem 1.65rem}.textlink{border-bottom:1px solid #a78990;padding-bottom:2px}
+.hero{padding:3.6rem 0 3.1rem;display:grid;grid-template-columns:.95fr 1.05fr;align-items:center;gap:4.7%}.intro{animation:enter .7s both}.kicker,.micro,.stage-label{font-size:.73rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--wine)}.kicker{display:flex;align-items:center;gap:.65rem}.kicker i{width:1.9rem;height:2px;background:var(--wine);display:inline-block}h1,h2,h3,.big-price,.estimate strong{font-family:var(--serif);font-weight:400}h1{font-size:clamp(4.1rem,7.5vw,7.1rem);letter-spacing:-.073em;line-height:.95;margin:1.25rem 0}h1 em,h2 em{font-weight:400;color:var(--wine);letter-spacing:-.075em}.lede{font-size:1.07rem;max-width:420px;color:var(--muted);line-height:1.7}.actions{margin-top:1.8rem;flex-wrap:wrap;gap:1.4rem}.feature{--wash:#efc4ce;position:relative;isolation:isolate;overflow:hidden;min-height:340px;height:clamp(355px,33.6vw,450px);border-radius:48% 48% 1.2rem 1.2rem / 37% 37% 1.2rem 1.2rem;background:radial-gradient(ellipse at 52% 27%,#fff1df 0%,var(--wash) 69%);border:1px solid #d5a9ac;animation:enter .8s both;transition:background .45s}.feature canvas{position:absolute;inset:1% 0 12%;width:100%;height:87%;z-index:1}.orb{position:absolute;border:1px solid #ffffff70;inset:8% 12% 16%;border-radius:50%}.orb:after,.orb:before{content:"";position:absolute;inset:4%;border:1px solid #ffffff55;border-radius:inherit}.orb:before{inset:9%}.stars{position:absolute;top:30%;right:13%;color:#fff5d4;font-size:2.6rem}.feature figcaption{position:absolute;bottom:4%;left:5%;right:5%;display:flex;align-items:end;justify-content:space-between}.feature .micro{font-size:.62rem}.feature strong{display:block;font:italic 500 clamp(1.45rem,3vw,2.05rem)/1 var(--serif);color:#53253a}.switch{display:flex;gap:6px}.switch button,.rotate-bar button{background:#fff9f195;border:1px solid #8c5a6880;color:var(--wine);border-radius:50%;width:34px;height:34px;font-size:1.35rem;display:grid;place-content:center}.switch button:hover,.rotate-bar button:hover{background:#fff9ef}
+.section{padding:3.5rem 0 4.5rem}.heading{display:flex;align-items:end;justify-content:space-between;gap:1.5rem;margin-bottom:1.6rem}.heading p:not(.kicker){max-width:295px;color:var(--muted)}h2{font-size:clamp(2.8rem,5.3vw,4.9rem);letter-spacing:-.065em;line-height:1.02;margin:.53rem 0 .12rem}h3{font-size:1.62rem;line-height:1.22;letter-spacing:-.035em}.collection{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem}.product{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:1rem;overflow:hidden;background:var(--card)}.swatch-art{display:block;width:100%;height:clamp(170px,16vw,225px);background:radial-gradient(ellipse at 55% 30%,#fff1e4,var(--wash) 80%);border-bottom:1px solid var(--line)}.product-info{padding:1.1rem 1.25rem;display:flex;align-items:stretch;flex-direction:column;flex:1}.product-info p{color:var(--muted);margin:.35rem 0 1rem;font-size:.93rem}.product-bottom{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto}.product-bottom span{font-size:.86rem;color:var(--wine);font-weight:650}.linkbtn{background:none;border:0;padding:.22rem 0;color:var(--wine);border-bottom:1px solid #a47a88;font-weight:650}.linkbtn:hover{color:var(--ink)}
+.studio-section{background:var(--sand);border-block:1px solid var(--line)}.workbench,.ordergrid{display:grid;grid-template-columns:1.08fr .92fr;gap:1.8rem;align-items:start}.visual,.panel,.paper{min-width:0}.stage{position:relative;background:radial-gradient(ellipse at 51% 38%,#fff4e7,#ebd6d1 78%);border:1px solid #ccb4ac;border-radius:1.25rem;overflow:hidden}.stage:before{content:"";position:absolute;inset:7% 10% 11%;border:1px solid #ffffff90;border-radius:50%;pointer-events:none}.stage-label{position:absolute;z-index:2;top:1.1rem;left:1.15rem;font-size:.68rem;pointer-events:none}.stage canvas{width:100%;display:block;height:clamp(290px,32vw,400px);position:relative;cursor:grab;touch-action:pan-y}.stage canvas:active{cursor:grabbing}.rotate-bar{display:flex;align-items:center;justify-content:center;gap:.65rem;padding:.1rem 0 .85rem;color:var(--muted);font-size:.8rem}.rotate-bar button{width:32px;height:32px}.cameras,.stepnav{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap}.cameras{justify-content:center;margin:.8rem 0}.cameras button,.stepnav button,.choice{background:transparent;border:1px solid var(--line);border-radius:100px;padding:.42rem .78rem;font-size:.86rem}.cameras button[aria-pressed=true],.stepnav button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff8ee}.choice[aria-pressed=true]{background:#f6dce4;color:#612039;border-color:var(--wine);box-shadow:0 0 0 1px var(--wine) inset}.choice:hover,.stepnav button:hover:not([aria-pressed=true]),.cameras button:hover:not([aria-pressed=true]){background:#f4e5df}.ingredients{display:flex;gap:.65rem 1rem;justify-content:center;flex-wrap:wrap;color:var(--muted);font-size:.82rem}.dot{height:13px;width:13px;border-radius:50%;border:1px solid #0003;display:inline-block;vertical-align:-1px;margin-right:.35rem}.panel,.paper{border:1px solid var(--line);border-radius:1rem;background:var(--card);padding:clamp(1rem,2.3vw,1.9rem)}.stepnav{padding-bottom:1rem;border-bottom:1px solid var(--line)}.stepnav button{border-color:transparent}.choices{border:0;padding:0;margin:1rem 0}.choices legend,.form label,.letter-label{font-size:.88rem;font-weight:700}.choices legend{margin-bottom:.4rem}.choice{margin:.07rem .18rem .14rem 0;display:inline-flex;align-items:center}.choice .dot{width:15px;height:15px}.estimate{border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:.65rem;padding-top:1.1rem;margin-top:1rem}.estimate strong,.micro{display:block}.estimate strong,.big-price{font-size:1.65rem;letter-spacing:-.04em}.notice{color:var(--wine);font-weight:600}.notice:not(:empty){margin-top:.85rem}.form{display:grid;gap:1rem}.form label,.letter-label{display:grid;gap:.35rem}.form input,.form select,#inscription{width:100%;min-height:44px;border:1px solid #bda6a1;border-radius:.45rem;background:#fffdf7;padding:.55rem .7rem;font-weight:400}.pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.form button{justify-self:start}.form .notice:not(:empty){margin:0}.letter-label{margin-top:1.2rem}.subtle{color:var(--muted);font-size:.86rem}.tracking{padding:4rem 0;background:#f1d9df}.tracking .ordergrid{align-items:center}.tracking p:not(.kicker){margin-top:.7rem;color:var(--muted)}.tracking .paper{border-color:#d6b8bf}.ordergrid .paper h3{margin-bottom:1rem}.recipe{display:grid;grid-template-columns:max-content 1fr;gap:.32rem 1.1rem;margin:1rem 0}.recipe dt{color:var(--muted)}.recipe dd{margin:0;overflow-wrap:anywhere}.queuebar{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}.queuebar h3{margin-right:auto}.queuebar button{background:transparent;padding:.38rem 1rem}.order-card{border:1px solid var(--line);border-radius:.65rem;padding:1rem;background:var(--card);margin:.6rem 0}.order-card summary{cursor:pointer;font-weight:650}.order-card .button{margin-top:.6rem}.narrow{max-width:480px}.code{display:block;font-size:1.05rem;font-weight:700;color:var(--wine);overflow-wrap:anywhere}.foot{display:flex;gap:1.25rem;align-items:center;min-height:95px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}.foot .wordmark{color:var(--ink);font-size:1.65rem}.foot>span{margin-right:auto}
+@keyframes enter{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}@media(max-width:900px){.wrap,.mast{width:calc(100% - 48px)}.hero{gap:1rem}.collection{gap:.75rem}.product-info{padding:1rem}.workbench,.ordergrid{gap:1rem}.nav-action{display:none}}
+@media(max-width:680px){.wrap,.mast{width:calc(100% - 32px)}.mast{gap:.65rem;min-height:64px}.wordmark{font-size:1.6rem}.floret{font-size:1.4rem}nav{gap:.7rem}nav a{font-size:.78rem}.hero{grid-template-columns:1fr;gap:1.7rem;padding:2.55rem 0 1.2rem}.lede{font-size:1rem}.feature{min-height:0;height:clamp(275px,72vw,390px)}.intro h1{font-size:clamp(4.05rem,13vw,5.5rem);margin:.9rem 0}.actions{margin-top:1.1rem}.heading{align-items:start;flex-direction:column;gap:.55rem}.heading p:not(.kicker){max-width:100%}.section{padding:2.4rem 0 3rem}.collection{grid-template-columns:1fr}.product{display:grid;grid-template-columns:38% 1fr}.swatch-art{height:100%;min-height:165px;border-bottom:0;border-right:1px solid var(--line)}.product-info h3{font-size:1.4rem}.workbench,.ordergrid{grid-template-columns:1fr}.panel{padding:1.05rem}.tracking{padding:2.6rem 0}.stage canvas{height:clamp(275px,77vw,355px)}.foot{flex-wrap:wrap;padding:1.2rem 0;gap:.65rem 1rem}.foot>span{width:calc(100% - 115px);margin:0}.feature .switch button{width:36px;height:36px}}@media(max-width:380px){.mast{align-items:flex-start;flex-direction:column;padding:.8rem 0}.pair{grid-template-columns:1fr}.product{grid-template-columns:32% 1fr}.product-bottom{align-items:start;flex-direction:column}.estimate .button{padding:.62rem .8rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+</style></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><a class="wordmark" href="#home" aria-label="Butterform Cake Studio, home"><span class="floret" aria-hidden="true">✿</span> butterform<span class="brand-dot">.</span></a><nav aria-label="Main"><a href="#collection">Collection</a><a href="#studio">Cake studio</a><a class="online" href="#track">Track order</a></nav><a class="outline nav-action" href="#studio">Design a cake</a></header>
+<main id="main">
+<section id="home" class="hero wrap">
+ <div class="intro"><p class="kicker"><i></i> Bespoke cake studio · Sargodha</p><h1>Cake, with<br><em>your twist.</em></h1><p class="lede">Choose the layers, swirl the buttercream and pipe a little message. See every detail on your own 3D cake.</p><div class="actions"><a class="button" href="#studio">Design my cake</a><a class="textlink" href="#collection">Explore the collection</a></div></div>
+ <figure class="feature" id="feature"><div class="orb" aria-hidden="true"></div><div class="stars" aria-hidden="true">✧</div><canvas id="heroCake" role="img" aria-label="Floating Cherry Ribbon pink cake decorated with cherries"></canvas><figcaption><div><span class="micro">From the collection</span><strong id="heroTitle">Cherry Ribbon</strong></div><div class="switch"><button type="button" id="prevHero" aria-label="Previous featured cake">‹</button><button type="button" id="nextHero" aria-label="Next featured cake">›</button></div></figcaption></figure>
+</section>
+<section id="collection" class="wrap section"><div class="heading"><div><p class="kicker"><i></i> The collection</p><h2>House <em>favourites.</em></h2></div><p>Pick a starting point. Every detail is yours to change.</p></div><div id="presets" class="collection"></div></section>
+<section id="studio" class="studio-section"><div class="wrap section"><div class="heading"><div><p class="kicker"><i></i> The cake studio</p><h2>Make it <em>yours.</em></h2></div><p>Build your cake from the sponge up.</p></div><div class="workbench">
+ <div class="visual"><div class="stage" id="stage"><span class="stage-label">Live cake preview</span><canvas id="liveCake" tabindex="0" role="img" aria-label="3D cake. Drag or use left and right arrow keys to rotate."></canvas><div class="rotate-bar"><button id="left" type="button" aria-label="Rotate cake left">↶</button><span>Drag to rotate</span><button id="right" type="button" aria-label="Rotate cake right">↷</button></div></div>
+ <div id="cameras" class="cameras" role="group" aria-label="Preview angle"><button data-camera="studio" aria-pressed="true">Studio view</button><button data-camera="top" aria-pressed="false">From above</button><button data-camera="layers" aria-pressed="false">See layers</button></div>
+ <div class="ingredients" id="ingredients"></div></div>
+ <div class="panel"><div class="stepnav" role="group" aria-label="Design controls"><button data-step="base" aria-pressed="true">Base &amp; layers</button><button data-step="finish" aria-pressed="false">Finish</button><button data-step="letter" aria-pressed="false">Lettering</button></div>
+ <div id="choices"></div>
+ <div class="estimate"><div><span class="micro">Your cake total</span><strong id="total" aria-live="polite"></strong></div><button id="reserve" class="button" type="button">Choose pickup</button></div><p id="designNotice" role="status" class="notice"></p></div>
+ </div></div></section>
+<section id="pickup" class="wrap section online" hidden><div class="heading"><div><p class="kicker"><i></i> Pickup order</p><h2>Save your <em>slice.</em></h2></div><p>Pay at pickup in Sargodha. One cake per window, up to 30 days ahead.</p></div><div class="ordergrid">
+ <div class="paper"><h3>Your design</h3><div id="recipe"></div><p id="checkoutPrice" class="big-price"></p></div>
+ <form id="orderForm" class="paper form"><label>Pickup name<input name="name" autocomplete="name" required minlength="2" maxlength="70"></label><label>Phone number<input type="tel" name="phone" autocomplete="tel" required minlength="7" maxlength="20" placeholder="03xx xxxxxxx"></label><div class="pair"><label>Pickup date<input id="day" name="day" type="date" required></label><label>Pickup window<select id="slot" name="slot" required></select></label></div><button class="button" id="place" type="submit">Reserve cake</button><p id="orderNotice" class="notice" role="status"></p></form></div></section>
+<section id="track" class="tracking online"><div class="wrap ordergrid"><div><p class="kicker"><i></i> Pickup tracking</p><h2>From oven<br>to <em>occasion.</em></h2><p>Keep your code to check when your cake is ready.</p></div><div class="paper"><form id="trackForm" class="form"><label>Order code<input name="code" id="trackingCode" required maxlength="19" autocapitalize="characters" spellcheck="false" placeholder="BF-…"></label><button class="button">Track my order</button></form><div id="tracking" role="status"></div></div></div></section>
+<section id="baker" class="wrap section online" hidden><div class="heading"><div><p class="kicker"><i></i> Bakery team</p><h2>The baker <em>desk.</em></h2></div></div><form id="loginForm" class="paper form narrow"><label>Baker password<input type="password" name="password" autocomplete="current-password" required></label><button class="button">Sign in</button></form><div id="queueTools" hidden><div class="queuebar"><h3>Pickup orders</h3><button id="refresh">Refresh</button><button id="logout">Sign out</button></div><div id="queue"></div></div><p id="bakerNotice" class="notice" role="status"></p></section>
+</main>
+<footer class="wrap foot"><a class="wordmark" href="#home">butterform<span class="brand-dot">.</span></a><span>Custom cakes · Sargodha, Pakistan</span><a class="online" href="#baker">Baker desk</a><a href="#home">Back to top</a></footer>
+<script>
+/* Shared between the designer and the order API. Prices are in PKR. */
+(function (root) {
+  const options = {
+    shape: [["Round",0],["Soft square",150]],
+    size: [["1 lb",1450],["2 lb",2450],["3 lb",3400]],
+    sponge: [["Vanilla bean",0,"#e6b77d"],["Chocolate",150,"#735046"],["Strawberry",100,"#ea9b9f"]],
+    filling: [["Vanilla cream",0,"#fff0cc"],["Berry jam",150,"#ae3852"],["Dark ganache",200,"#593935"]],
+    icing: [["Rose",0,"#f19db1"],["Vanilla",0,"#fae8bd"],["Pistachio",0,"#afc6a0"],["Cocoa",0,"#83574e"],["Lavender",0,"#c6b1dc"]],
+    piping: [["Shells",100],["Pearls",75],["Smooth",0]],
+    topping: [["Cherries",200],["Daisies",175],["Candles",125],["Sprinkles",75],["Bare",0]]
+  };
+  const titles = {shape:"Shape",size:"Size",sponge:"Sponge",filling:"Filling",icing:"Buttercream",piping:"Piping",topping:"Topping"};
+  const base = {shape:"Round",size:"1 lb",sponge:"Vanilla bean",filling:"Vanilla cream",icing:"Rose",piping:"Shells",topping:"Cherries",message:""};
+  const cakes = [
+    {name:"Cherry Ribbon",note:"Rose buttercream, scalloped piping and glossy red cherries.",design:{...base}},
+    {name:"Midnight Cocoa",note:"Chocolate sponge, dark ganache and a ring of birthday candles.",design:{...base,sponge:"Chocolate",filling:"Dark ganache",icing:"Cocoa",topping:"Candles",piping:"Pearls"}},
+    {name:"Daisy Daydream",note:"Strawberry sponge, berry jam and hand-piped vanilla daisies.",design:{...base,sponge:"Strawberry",filling:"Berry jam",icing:"Pistachio",topping:"Daisies"}}
+  ];
+  const slots = ["11 am – 1 pm","2 pm – 4 pm","5 pm – 7 pm"];
+  const stages = ["Received","Baking","Ready for pickup","Collected"];
+  function details(key, value) { return options[key].find(row=>row[0]===value); }
+  function price(design) { return Object.keys(options).reduce((sum,key)=>sum+details(key,design[key])[1],0); }
+  function money(value) { return "PKR "+Number(value).toLocaleString("en-US"); }
+  function cleanDesign(input) {
+    if (!input || typeof input!=="object") return null;
+    const design={};
+    for (const key of Object.keys(options)) {
+      if (!details(key,input[key])) return null;
+      design[key]=input[key];
+    }
+    if(typeof input.message!=="string" || [...input.message].length>32 || /[\u0000-\u001f\u007f]/.test(input.message)) return null;
+    design.message=input.message.trim();
+    return design;
+  }
+  function dates(now=new Date()) {
+    const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Karachi",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(now);
+    const get=key=>parts.find(part=>part.type===key).value;
+    const day=Date.UTC(+get("year"),+get("month")-1,+get("day"));
+    const iso=n=>new Date(day+n*86400000).toISOString().slice(0,10);
+    return {min:iso(1),max:iso(30)};
+  }
+  const catalog={options,titles,base,cakes,slots,stages,details,price,money,cleanDesign,dates};
+  if(typeof module!=="undefined" && module.exports) module.exports=catalog;
+  else root.ButterCatalog=catalog;
+})(globalThis);
+
+/* A small 3D model in cake-sized units. The same faces feed WebGL and Canvas. */
+(function (root) {
+  const {details}=root.ButterCatalog;
+  const PI=Math.PI, TAU=2*PI, sin=Math.sin, cos=Math.cos;
+  const norm=v=>{const n=Math.hypot(...v)||1;return v.map(x=>x/n)};
+  const light=norm([-.52,.88,.44]);
+  function rgb(hex){return [1,3,5].map(i=>parseInt(hex.slice(i,i+2),16))}
+  function mix(a,b,t){const x=rgb(a),y=rgb(b);return "#"+x.map((v,i)=>Math.round(v*(1-t)+y[i]*t).toString(16).padStart(2,"0")).join("")}
+  function model(d) {
+    const faces=[], vertices=[];
+    const soft=d.shape==="Soft square";
+    const c=details("icing",d.icing)[2], cream=mix(c,"#fff5de",.46);
+    const H=.81+(d.size==="2 lb"?.11:d.size==="3 lb"?.19:0);
+    function edge(t,r,rounded=soft){let x=cos(t),z=sin(t);if(rounded){const k=Math.pow(Math.pow(Math.abs(x),4)+Math.pow(Math.abs(z),4),-.25);x*=k*.93;z*=k*.93}return [x*r,z*r]}
+    function face(points,n,hue,lift=0,cover=0,gloss=0){
+      const normal=norm(n), dot=Math.max(0,normal.reduce((s,x,i)=>s+x*light[i],0));
+      const lum=.73+.28*dot, shine=gloss*Math.pow(dot,10);
+      const color=rgb(hue).map(v=>Math.round(Math.min(255,v*lum+shine)));
+      const center=points.reduce((a,p)=>a.map((x,i)=>x+p[i]/points.length),[0,0,0]);
+      faces.push({points,center,lift,cover,fill:"rgb("+color.join(",")+")"});
+      for(let k=1;k<points.length-1;k++)for(const p of [points[0],points[k],points[k+1]])vertices.push(...p,...color.map(x=>x/255),lift,cover);
+    }
+    function cylinder(r0,r1,y0,y1,color,lift=0,cover=0,rounded=soft){
+      const N=48;
+      for(let i=0;i<N;i++){
+        const t=i*TAU/N,u=(i+1)*TAU/N;
+        const [a,b]=edge(t,r0,rounded),[e,g]=edge(u,r0,rounded),[h,j]=edge(t,r1,rounded),[k,l]=edge(u,r1,rounded);
+        face([[a,y0,b],[e,y0,g],[k,y1,l],[h,y1,j]],[g-b,(r0-r1)*(Math.hypot(e-a,g-b)/(y1-y0||1)),a-e],color,lift,cover);
+        face([[0,y1,0],[h,y1,j],[k,y1,l]],[0,1,0],color,lift,cover);
+      }
+    }
+    function ball(x,y,z,rx,ry,rz,color,lift=0,gloss=4,segments=10,rings=6,turn=0){
+      function point(t,p){let a=rx*cos(p)*cos(t),b=rz*cos(p)*sin(t);return [x+a*cos(turn)-b*sin(turn),y+ry*sin(p),z+a*sin(turn)+b*cos(turn)]}
+      for(let row=0;row<rings;row++)for(let i=0;i<segments;i++){
+        const a=i*TAU/segments,b=(i+1)*TAU/segments,p=-PI/2+row*PI/rings,q=p+PI/rings;
+        const normal=[cos((p+q)/2)*cos((a+b)/2+turn),sin((p+q)/2),cos((p+q)/2)*sin((a+b)/2+turn)];
+        face([point(a,p),point(b,p),point(b,q),point(a,q)],normal,color,lift,0,gloss);
+      }
+    }
+    function tube(a,b,r,color,lift=0){
+      const dir=norm(b.map((x,i)=>x-a[i])),ref=Math.abs(dir[1])>.9?[1,0,0]:[0,1,0];
+      const cross=(u,v)=>[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]];
+      const x=norm(cross(dir,ref)),z=cross(dir,x);
+      function side(t){return x.map((v,k)=>v*cos(t)+z[k]*sin(t))}
+      for(let i=0;i<6;i++){const n=side(i*TAU/6),m=side((i+1)*TAU/6),at=(p,v)=>p.map((u,k)=>u+r*v[k]);face([at(a,n),at(a,m),at(b,m),at(b,n)],n,color,lift)}
+    }
+    cylinder(1.11,1.13,-.12,-.085,"#bb895e",0,0,false);
+    cylinder(1.13,1.11,-.085,-.05,"#fcdfb1",0,0,false);
+    cylinder(.958,.963,-.045,H*.43,details("sponge",d.sponge)[2],0);
+    cylinder(.956,.956,H*.43,H*.55,details("filling",d.filling)[2],.36);
+    cylinder(.958,.953,H*.55,H-.085,details("sponge",d.sponge)[2],.72);
+    cylinder(.99,1.0,-.035,.025,c,0,1);
+    cylinder(1,1,.025,H-.035,c,0,1);
+    cylinder(1,.982,H-.035,H+.008,c,1);
+    cylinder(.982,.94,H+.008,H+.023,mix(c,"#fff8e6",.10),1);
+    if(d.piping!=="Smooth"){
+      const shells=d.piping==="Shells", count=shells?30:36;
+      for(const level of [0,1])for(let k=0;k<count;k++){
+        const t=k*TAU/count,[x,z]=edge(t,level?.931:.982);
+        ball(x,level?H+.037:.034,z,shells?.118:.069,shells?.073:.065,.069,cream,level,3,8,4,t+PI/2-.14);
+      }
+      if(shells)for(let k=0;k<12;k++){
+        let previous;
+        for(let j=0;j<=6;j++){
+          const t=(k+j/6)*TAU/12,[x,z]=edge(t,1.005),pt=[x,H*.79-.098*sin(PI*j/6),z];
+          if(previous)tube(previous,pt,.011,cream,0);previous=pt;
+        }
+      }
+    }
+    if(d.topping==="Sprinkles"){
+      for(let k=0;k<46;k++){const t=k*2.39996,r=.23+.58*((k*17%47)/47),x=r*cos(t),z=r*sin(t);
+        tube([x,H+.033,z],[x+.055*cos(k),H+.04,z+.055*sin(k)],.013,["#fff1ad","#b34260","#e59a62","#83acaa","#b690be"][k%5],1)}
+    } else if(d.topping!=="Bare"){
+      for(let k=0;k<(d.topping==="Daisies"?7:6);k++){
+        const t=k*TAU/(d.topping==="Daisies"?7:6)+.19,[x,z]=edge(t,.736),y=H+.038;
+        if(d.topping==="Cherries"){
+          ball(x,y+.112,z,.116,.116,.112,k%2?"#b82141":"#c3314d",1,62,14,8);
+          let old=[x,y+.203,z];for(let j=1;j<=6;j++){const u=j/6,pt=[x+.13*u*u*cos(t+.7),y+.20+.25*u-.045*u*u,z+.15*u*u*sin(t+.7)];tube(old,pt,.009,"#633d37",1);old=pt}
+        } else if(d.topping==="Daisies"){
+          for(let j=0;j<7;j++){const a=j*TAU/7+t;ball(x+.081*cos(a),y+.028,z+.081*sin(a),.074,.029,.041,"#fff3d6",1,3,7,4,a)}
+          ball(x,y+.048,z,.05,.037,.05,"#eab34d",1,7,8,4);
+        } else if(d.topping==="Candles"){
+          const top=[x,y+.29,z];tube([x,y,z],top,.031,k%2?"#edc3bb":"#e9b872",1);tube(top,[x,y+.332,z],.006,"#593d32",1);
+          ball(x,y+.358,z,.031,.064,.031,"#ffb457",1,18,8,5);
+        }
+      }
+    }
+    return {faces,buffer:new Float32Array(vertices),height:H};
+  }
+  let engine;
+  function gpu(){
+    if(engine!==undefined)return engine;
+    engine=null;
+    try{
+      const surface=document.createElement("canvas"),gl=surface.getContext("webgl",{alpha:true,antialias:true,premultipliedAlpha:true,preserveDrawingBuffer:false});
+      if(!gl)return null;
+      function shader(type,src){const sh=gl.createShader(type);gl.shaderSource(sh,src);gl.compileShader(sh);if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error("shader");return sh}
+      const program=gl.createProgram();
+      gl.attachShader(program,shader(gl.VERTEX_SHADER,"attribute vec3 pos,col; attribute vec2 layer; uniform vec4 view; uniform vec4 scene; varying vec3 color; varying float hide; void main(){float x=pos.x*view.x+pos.z*view.y;float z=-pos.x*view.y+pos.z*view.x;float y=pos.y+layer.x*scene.z-scene.w;gl_Position=vec4(x*scene.x,(y*view.z-z*view.w)*scene.y,-(z*view.z+y*view.w)*0.25,1.0);color=col;hide=layer.y;}"));
+      gl.attachShader(program,shader(gl.FRAGMENT_SHADER,"precision mediump float; uniform float open; varying vec3 color; varying float hide; void main(){if(hide>.5&&open>.035)discard;gl_FragColor=vec4(color,1.0);}"));
+      gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))return null;
+      const buffer=gl.createBuffer(),attributes=["pos","col","layer"].map(n=>gl.getAttribLocation(program,n));
+      const [view,scene,open]=["view","scene","open"].map(n=>gl.getUniformLocation(program,n));
+      gl.useProgram(program);gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.bindBuffer(gl.ARRAY_BUFFER,buffer);
+      [3,3,2].forEach((size,i)=>{gl.enableVertexAttribArray(attributes[i]);gl.vertexAttribPointer(attributes[i],size,gl.FLOAT,false,32,[0,12,24][i])});
+      surface.addEventListener("webglcontextlost",()=>{engine=null});
+      let last=null;
+      engine={paint(ctx,data,w,h,angle,elev,scale,spread,center){
+        if(gl.isContextLost())return false;
+        if(surface.width!==w||surface.height!==h){surface.width=w;surface.height=h}
+        gl.viewport(0,0,w,h);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+        if(last!==data){gl.bufferData(gl.ARRAY_BUFFER,data.buffer,gl.STATIC_DRAW);last=data}
+        gl.uniform4f(view,cos(angle),sin(angle),cos(elev),sin(elev));gl.uniform4f(scene,2*scale/w,2*scale/h,spread,center);gl.uniform1f(open,spread);
+        gl.drawArrays(gl.TRIANGLES,0,data.buffer.length/8);ctx.drawImage(surface,0,0);return true;
+      }};
+    }catch(_){engine=null}return engine;
+  }
+  const active=new Set();let timer=0,last=0;
+  function clock(now){timer=0;if(document.hidden)return;if(now-last>=40){last=now;for(const v of active)if(v.visible&&v.canvas.isConnected)v.tick(now)}
+    if([...active].some(v=>v.visible&&v.animate&&!v.reduced))timer=requestAnimationFrame(clock)}
+  function wake(){if(!timer&&!document.hidden)timer=requestAnimationFrame(clock)}
+  if(typeof document!=="undefined")document.addEventListener("visibilitychange",wake);
+  class CakeView{
+    constructor(canvas,design,animated=false){
+      this.canvas=canvas;this.ctx=canvas.getContext("2d");this.animate=animated;this.turn=-.22;this.elev=.39;this.mode="studio";this.spread=0;this.tilt=.39;this.visible=true;
+      this.reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;this.set(design);active.add(this);
+      this.resize=new ResizeObserver(()=>{this.draw(performance.now());wake()});this.resize.observe(canvas);
+      this.observe=new IntersectionObserver(entries=>{this.visible=entries[0].isIntersecting;if(this.visible){this.draw(performance.now());wake()}});this.observe.observe(canvas);wake();
+    }
+    set(design){this.design={...design};this.data=model(design);this.draw(performance.now());wake()}
+    label(message){this.design.message=message;this.draw(performance.now())}
+    camera(mode){this.mode=mode;this.tilt=mode==="top"?1.43:mode==="layers"?.32:.39;if(this.reduced){this.elev=this.tilt;this.spread=mode==="layers"?.57:0}this.draw(performance.now());wake()}
+    rotate(delta){this.turn+=delta;this.draw(performance.now())}
+    tick(now){if(!this.animate)return;this.elev+=(this.tilt-this.elev)*.17;this.spread+=((this.mode==="layers"?.57:0)-this.spread)*.17;this.draw(now)}
+    draw(now){
+      const canvas=this.canvas,ctx=this.ctx,data=this.data;if(!ctx||!data)return;
+      const w=Math.round(canvas.clientWidth*Math.min(devicePixelRatio||1,1.65)),h=Math.round(canvas.clientHeight*Math.min(devicePixelRatio||1,1.65));
+      if(w<4||h<4)return;if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
+      const wave=this.animate&&!this.reduced&&!this.dragging?sin(now*.00085):0,angle=this.turn+.045*wave,elev=this.elev,spread=this.spread;
+      const scale=Math.min(w*.346,h*(.395-.06*spread)),center=data.height*.48+.13+spread*.52+wave*.023;
+      const ca=cos(angle),sa=sin(angle),ce=cos(elev),se=sin(elev);
+      function project(x,y,z){const q=-x*sa+z*ca;return [w/2+scale*(x*ca+z*sa),h/2-scale*((y-center)*ce-q*se),q*ce+(y-center)*se]}
+      ctx.clearRect(0,0,w,h);
+      const ground=project(0,-.21,0),sx=scale*1.15,sy=Math.max(scale*.095,scale*.22*se);
+      ctx.save();ctx.translate(w/2,ground[1]+sy*.42);ctx.scale(sx,sy);const grad=ctx.createRadialGradient(0,0,0,0,0,1);grad.addColorStop(0,"rgba(85,39,49,.25)");grad.addColorStop(.52,"rgba(103,56,58,.12)");grad.addColorStop(1,"rgba(103,56,58,0)");ctx.fillStyle=grad;ctx.beginPath();ctx.arc(0,0,1,0,TAU);ctx.fill();ctx.restore();
+      const renderer=gpu();
+      if(!renderer||!renderer.paint(ctx,data,w,h,angle,elev,scale,spread,center)){
+        const faces=data.faces.filter(f=>!f.cover||spread<.035).map(f=>[project(f.center[0],f.center[1]+spread*f.lift,f.center[2])[2],f]).sort((a,b)=>a[0]-b[0]);
+        for(const [,f] of faces){ctx.beginPath();f.points.forEach((p,i)=>{const q=project(p[0],p[1]+spread*f.lift,p[2]);if(i)ctx.lineTo(q[0],q[1]);else ctx.moveTo(q[0],q[1])});ctx.closePath();ctx.fillStyle=f.fill;ctx.fill()}
+      }
+      if(this.design.message){
+        const y=data.height+.035+spread,o=project(0,y,0),a=project(1,y,0),b=project(0,y,1);
+        ctx.save();ctx.transform(a[0]-o[0],a[1]-o[1],b[0]-o[0],b[1]-o[1],o[0],o[1]);
+        /* Work in 100 units per cake radius so font metrics stay consistent. */
+        ctx.scale(.01,.01);ctx.textAlign="center";ctx.textBaseline="middle";ctx.font="italic 600 19px Georgia,serif";
+        ctx.fillStyle=this.design.icing==="Cocoa"?"#fff0d2":"#842441";
+        const s=this.design.message,words=s.split(" ");if(words.length>1&&s.length>14){
+          let cut=1;while(cut<words.length-1&&words.slice(0,cut).join(" ").length<s.length/2-3)cut++;
+          ctx.fillText(words.slice(0,cut).join(" "),0,-10,105);ctx.fillText(words.slice(cut).join(" "),0,11,105);
+        }else ctx.fillText(s,0,0,108);ctx.restore();
+      }
+    }
+  }
+  root.ButterView={CakeView,model};
+})(globalThis);
+
+(function(){
+  const C=ButterCatalog, $=id=>document.getElementById(id);
+  function el(tag,cls,txt){const node=document.createElement(tag);if(cls)node.className=cls;if(txt!==undefined)node.textContent=txt;return node}
+  function dot(color){const node=el("span","dot");node.style.background=color;node.setAttribute("aria-hidden","true");return node}
+  const preview=document.documentElement.dataset.preview==="yes"||location.protocol==="file:";
+  let design={...C.base},step="base",feature=0;
+  try{design=C.cleanDesign(JSON.parse(localStorage.getItem("butterform.design")))||design}catch{}
+  const live=new ButterView.CakeView($("liveCake"),design,true);
+  const hero=new ButterView.CakeView($("heroCake"),C.cakes[0].design,true);
+  const washes=["#edbdca","#cdb0a1","#bccfba"];
+  function setHero(index){feature=(index+C.cakes.length)%C.cakes.length;const c=C.cakes[feature];hero.set(c.design);$("feature").style.setProperty("--wash",washes[feature]);$("heroTitle").textContent=c.name;$("heroCake").setAttribute("aria-label",c.name+". "+c.note)}
+  $("prevHero").onclick=()=>setHero(feature-1);$("nextHero").onclick=()=>setHero(feature+1);
+  function persist(){try{localStorage.setItem("butterform.design",JSON.stringify(design))}catch{}}
+  function renderTotal(){const price=C.money(C.price(design));$("total").textContent=price;$("ingredients").replaceChildren(...["sponge","filling"].map(k=>{const s=el("span");s.append(dot(C.details(k,design[k])[2]),design[k]);return s}));$("liveCake").setAttribute("aria-label",design.shape+" "+design.size+" cake, "+design.icing+" buttercream and "+design.topping+". Drag or use arrow keys to rotate.");if(!preview)document.dispatchEvent(new Event("designchange"))}
+  function camera(name){live.camera(name);document.querySelectorAll("[data-camera]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.camera===name))}
+  function renderChoices(){
+    document.querySelectorAll("[data-step]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.step===step));
+    const parent=$("choices");parent.replaceChildren();
+    if(step==="letter"){
+      const lab=el("label","letter-label","Message on top"),input=el("input");input.id="inscription";input.maxLength=32;input.value=design.message;input.placeholder="Happy Birthday, Azka!";lab.append(input);
+      const counter=el("p","subtle",Array.from(input.value).length+" / 32");
+      input.addEventListener("input",()=>{design.message=input.value;live.label(design.message);counter.textContent=Array.from(input.value).length+" / 32";persist();renderTotal()});
+      parent.append(lab,counter);return;
+    }
+    const keys=step==="base"?["shape","size","sponge","filling"]:["icing","piping","topping"];
+    keys.forEach(key=>{
+      const field=el("fieldset","choices");field.append(el("legend","",C.titles[key]));
+      for(const [label,extra,color] of C.options[key]){
+        const b=el("button","choice");b.type="button";if(color)b.append(dot(color));b.append(label);b.setAttribute("aria-pressed",design[key]===label);
+        b.title=key==="size"?C.money(extra):extra?"Adds "+C.money(extra):"Included";
+        b.onclick=()=>{design[key]=label;for(const sibling of field.querySelectorAll("button"))sibling.setAttribute("aria-pressed",sibling===b);live.set(design);if(key==="sponge"||key==="filling")camera("layers");persist();renderTotal()};field.append(b);
+      }parent.append(field);
+    });
+  }
+  document.querySelectorAll("[data-step]").forEach(b=>b.onclick=()=>{step=b.dataset.step;renderChoices();camera(step==="letter"?"top":"studio")});
+  document.querySelectorAll("[data-camera]").forEach(b=>b.onclick=()=>camera(b.dataset.camera));
+  function selectCake(c){design={...c.design};step="base";renderChoices();live.set(design);camera("studio");persist();renderTotal();location.hash="studio";$("studio").scrollIntoView()}
+  C.cakes.forEach((c,i)=>{
+    const card=el("article","product"),canvas=el("canvas","swatch-art");canvas.style.setProperty("--wash",washes[i]);canvas.setAttribute("role","img");canvas.setAttribute("aria-label",c.name+". "+c.note);
+    const body=el("div","product-info"),bottom=el("div","product-bottom"),b=el("button","linkbtn","Customize");b.type="button";b.setAttribute("aria-label","Customize "+c.name);b.onclick=()=>selectCake(c);
+    bottom.append(el("span","",C.money(C.price(c.design))),b);body.append(el("h3","",c.name),el("p","",c.note),bottom);card.append(canvas,body);$("presets").append(card);new ButterView.CakeView(canvas,c.design);
+  });
+  const surface=$("liveCake");let lastX=null;
+  surface.onpointerdown=e=>{if(e.pointerType==="mouse"&&e.button!==0)return;lastX=e.clientX;live.dragging=true;surface.setPointerCapture(e.pointerId)};
+  surface.onpointermove=e=>{if(lastX!==null){live.rotate((e.clientX-lastX)*.014);lastX=e.clientX}};
+  surface.onlostpointercapture=surface.onpointercancel=surface.onpointerup=()=>{lastX=null;live.dragging=false};
+  surface.onkeydown=e=>{if(["ArrowLeft","ArrowRight"].includes(e.key)){e.preventDefault();live.rotate(e.key==="ArrowLeft"?-.18:.18)}};
+  $("left").onclick=()=>live.rotate(-.35);$("right").onclick=()=>live.rotate(.35);
+  function recipe(obj){const dl=el("dl","recipe");for(const [key,title] of Object.entries(C.titles)){dl.append(el("dt","",title),el("dd","",obj[key]))}if(obj.message)dl.append(el("dt","","Lettering"),el("dd","",obj.message));return dl}
+  if(preview){document.querySelectorAll(".online").forEach(n=>n.hidden=true);$("reserve").textContent="Review design";$("reserve").onclick=()=>{$("designNotice").replaceChildren(recipe(design),el("span","subtle","Pickup ordering opens when you start the full project."))}}
+  window.ButterApp={C,$,el,recipe,preview,current:()=>({...design})};
+  renderChoices();renderTotal();
+})();
+
+</script>
+</body></html>
